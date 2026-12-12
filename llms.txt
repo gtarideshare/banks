@@ -1,0 +1,30 @@
+# banks.mybonus.ca
+
+> MyBonus Banks — Canadian bank and fintech sign-up bonuses compared in 31 languages: Simplii, Tangerine, EQ Bank, KOHO, Neo Financial, Wise and Wealthsimple. Friend/new-customer amounts and deposit conditions stated; RESP CESG calculator included.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://banks.mybonus.ca/
+- https://banks.mybonus.ca/am/
+- https://banks.mybonus.ca/ar/
+- https://banks.mybonus.ca/bn/
+- https://banks.mybonus.ca/de/
+- https://banks.mybonus.ca/el/
+- https://banks.mybonus.ca/es/
+- https://banks.mybonus.ca/fa/
+- https://banks.mybonus.ca/fr/
+- https://banks.mybonus.ca/gu/
+- https://banks.mybonus.ca/he/
+- https://banks.mybonus.ca/hi/
+
+## Sitemap
+
+- https://banks.mybonus.ca/sitemap.xml (31 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
